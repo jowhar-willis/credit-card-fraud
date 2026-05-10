@@ -1,0 +1,6 @@
+pytest
+xgboost
+pandas
+scikit-learn
+imbalanced-learn
+flask
